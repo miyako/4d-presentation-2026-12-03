@@ -23,7 +23,7 @@
 - https://blog.4d.com/ja/fluent-ui-comes-to-list-forms/
 
 > [!TIP]
-> CSSはフォームロード時に評価されますので、ダイアログ表示中にデスクトップのテーマを変換した場合、ボタンや入力等のシステムフォントとCSS制御のオブジェクトの間で色使いの不一致が発生することになります。これは仕様です。
+> スタイルシートはフォームロード時に評価されますので、ダイアログ表示中にデスクトップのテーマを変換した場合、ボタンや入力等のシステムフォントとCSS制御のオブジェクトの間で色使いの不一致が発生することになります。これは仕様です。
 
 #### [垂直揃えとパディング](https://github.com/miyako/Webinar_PaddingVerticalAlign_InputStaticText)
 - https://blog.4d.com/ja/padding-and-vertical-alignment-fine-tune-text-placement-in-inputs-and-text-areas/
